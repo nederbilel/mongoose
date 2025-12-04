@@ -3,7 +3,7 @@
 // Fields: name (required string), age (number), favoriteFoods (array of strings).
 // Extras: Add simple validators and defaults for demonstration.
 
-import mongoose from '../db.js';
+import mongoose from '../../config/db.js';
 
 const { Schema } = mongoose;
 

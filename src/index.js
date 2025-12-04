@@ -3,7 +3,7 @@
 // Usage: Run with flags to execute different operations. See README for examples.
 // Note: Ensure your `.env` has MONGO_URI set in quotes.
 
-import { connectDB } from './db.js';
+import { connectDB } from '../config/db.js';
 import {
   createAndSavePerson,
   createManyPeople,
